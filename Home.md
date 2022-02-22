@@ -1,1 +1,1 @@
-Welcome to the nuclear-tech-reborn wiki!
+Welcome to the Nuclear Tech: Reborn wiki!
